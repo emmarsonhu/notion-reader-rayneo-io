@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="440" viewBox="0 0 1080 440" font-family="Roboto Condensed, Arial Narrow, Helvetica, Arial, sans-serif">
+<rect width="1080" height="440" fill="#000000"/>
+<text x="32" y="53" font-size="36" fill="#1B6629" textLength="573" lengthAdjust="spacingAndGlyphs">Designing for glanceable screens (Read)</text>
+<text x="972" y="53" font-size="36" fill="#1B6629" textLength="76" lengthAdjust="spacingAndGlyphs">100%</text>
+<rect x="32" y="64" width="1016" height="12" rx="6" fill="#44FF66"/>
+<text x="32" y="133" font-size="48" fill="#44FF66" textLength="793" lengthAdjust="spacingAndGlyphs">Leave space around the words so they are</text>
+<text x="32" y="197" font-size="48" fill="#44FF66" textLength="929" lengthAdjust="spacingAndGlyphs">comfortable to read while moving. A clear ending</text>
+<text x="32" y="261" font-size="48" fill="#44FF66" textLength="897" lengthAdjust="spacingAndGlyphs">tells the reader they are done, and offers one</text>
+<text x="32" y="325" font-size="48" fill="#44FF66" textLength="346" lengthAdjust="spacingAndGlyphs">obvious next step.</text>
+<rect x="34" y="366" width="110" height="56" rx="14" fill="#44FF66" stroke="#44FF66" stroke-width="4"/>
+<text x="54" y="407" font-size="36" fill="#000000" textLength="70" lengthAdjust="spacingAndGlyphs">Back</text>
+<rect x="158" y="366" width="126" height="56" rx="14" fill="none" stroke="#1B6629" stroke-width="4"/>
+<text x="179" y="407" font-size="36" fill="#1B6629" textLength="85" lengthAdjust="spacingAndGlyphs">Home</text>
+<rect x="298" y="366" width="186" height="56" rx="14" fill="none" stroke="#1B6629" stroke-width="4"/>
+<text x="319" y="407" font-size="36" fill="#1B6629" textLength="145" lengthAdjust="spacingAndGlyphs">Undo read</text>
+<rect x="498" y="366" width="222" height="56" rx="14" fill="none" stroke="#1B6629" stroke-width="4"/>
+<text x="518" y="407" font-size="36" fill="#1B6629" textLength="182" lengthAdjust="spacingAndGlyphs">Do this week</text>
+<rect x="734" y="366" width="192" height="56" rx="14" fill="none" stroke="#1B6629" stroke-width="4"/>
+<text x="755" y="407" font-size="36" fill="#1B6629" textLength="151" lengthAdjust="spacingAndGlyphs">Refer back</text>
+<text x="944" y="408" font-size="44" fill="#34C24E">›</text>
+</svg>
