@@ -8,6 +8,8 @@ Read your Notion pages on your glasses, hands free, using only the dial.
 
 This is a personal project, built with Claude in December 2026. It is not made or approved by RayNeo, Notion or Anthropic. The code is not shared. This page gives you enough to build your own version with Claude, though yours will not be exactly the same.
 
+This page describes version 28 of the app.
+
 ## What it does
 
 - Lists the Notion databases and pages you choose to share.
@@ -93,6 +95,7 @@ We tested this once, just after stopping. We have not tested it after restarting
 | Action | Result |
 |---|---|
 | Turn the dial | Move through a list, or change screen while reading |
+| Turn back from the first item in a list | Jump to the buttons; turn back again to return |
 | Press on a list | Open the item |
 | Press while reading | Open the menu |
 | Turn past the last screen | Move along the buttons |
